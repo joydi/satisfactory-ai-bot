@@ -1,0 +1,15 @@
+# Vision
+mss>=9.0.0                  # Schnelle Bildschirmaufnahme
+opencv-python>=4.8.0        # Bildverarbeitung
+numpy>=1.24.0               # Array-Operationen
+easyocr>=1.7.0              # Texterkennung (OCR)
+Pillow>=10.0.0              # Bildbearbeitung
+
+# LLM
+anthropic>=0.34.0           # Claude API
+
+# Eingabe-Steuerung
+pynput>=1.7.6               # Maus/Tastatur-Simulation
+
+# Utilities
+python-dotenv>=1.0.0        # Umgebungsvariablen laden

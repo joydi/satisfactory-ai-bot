@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Umgebungsvariablen (WICHTIG: enthält API-Keys!)
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Projekt-spezifisch
+data/
+assets/templates/*.png
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Persoenliche Claude-Code-Einstellungen
+.claude/settings.local.json
